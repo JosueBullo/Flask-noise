@@ -1,0 +1,30 @@
+tensorflow==2.13.0
+tensorflow-hub==0.14.0
+flask==2.3.3
+flask-cors==4.0.0
+pydub==0.25.1
+numpy==1.24.3
+
+# Flask & Web Framework
+flask==2.3.3
+flask-cors==4.0.0
+
+# TensorFlow & AI
+tensorflow==2.15.0
+tensorflow-hub==0.15.0
+
+# Audio Processing
+soundfile==0.12.1
+librosa==0.10.1
+pydub==0.25.1
+
+# Audio dependencies (system packages may be needed)
+# For Windows: pip install pysoundfile
+# or use: pip install soundfile
+
+# Scientific Computing
+numpy==1.24.3
+scipy==1.11.4
+
+# Utilities
+python-dotenv==1.0.0
