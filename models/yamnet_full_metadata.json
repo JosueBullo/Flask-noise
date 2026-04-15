@@ -1,0 +1,10 @@
+{
+  "training_date": "2026-04-14 22:07:56",
+  "training_time_minutes": 2.8,
+  "total_samples": 2290,
+  "reportable_samples": 1734,
+  "non_reportable_samples": 556,
+  "test_accuracy": 0.9279475982532751,
+  "model_type": "GradientBoosting",
+  "feature_dimension": 523
+}
